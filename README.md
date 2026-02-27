@@ -15,6 +15,5 @@ A check box enables a "relaxed" version where tiles can move freely into the bla
 7. To try solving the puzzle yourself, open `interactive.html` (link at the bottom of the main page). That page provides manual movement only and keeps the same metrics.
 
 A footer on each page credits the visualization project and links back and forth.
-Heuristic value and misplaced tile count are displayed above the board. The board updates in real time as
+Heuristic value and misplaced tile count are displayed above the board. The board updates in real time as tiles are moved manually or by the solver.
 
-tiles are moved manually or by the solver.
