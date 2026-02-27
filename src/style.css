@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+#board {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 5px;
+  background: #fff;
+  border-radius: 8px;
+}
+.tile {
+  background: #4a90e2;
+  font-size: 2rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s, transform 0.2s;
+  user-select: none;
+}
+.tile:hover:not(.empty) {
+  background: #357ab8;
+  transform: translateY(-2px);
+}
+.tile.empty {
+  background: #ffffff;
+  cursor: default;
+  box-shadow: inset 0 0 3px rgba(0,0,0,0.1);
+}
+#controls {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#controls label, #controls select, #controls button {
+  font-size: 1rem;
+}
+#current-algo,
+#start-heuristic,
+#heuristic,
+#misplaced,
+#moves {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

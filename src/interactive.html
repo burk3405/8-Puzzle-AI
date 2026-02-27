@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-page="interactive">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8 Puzzle Interactive</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>8‑Puzzle Interactive Solver</h1>
+    <div id="controls">
+        <button id="scramble">Scramble</button>
+        <label><input type="checkbox" id="relaxed" /> Relaxed moves</label>
+    </div>
+    <div id="start-heuristic">Start Heuristic: <span id="start-heuristic-val">-</span></div>
+    <div id="heuristic">Heuristic: <span id="heuristic-val">-</span></div>
+    <div id="misplaced">Misplaced tiles: <span id="misplaced-val">-</span></div>
+    <div id="moves">Moves: <span id="moves-val">0</span></div>
+    <div id="board"></div>
+    <p><a href="index.html">Back to AI visualization</a></p>
+    <footer>
+        <hr />
+        <p>8-Puzzle AI Visualization &amp; Interactive Solver &copy; 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

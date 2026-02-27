@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8 Puzzle AI Visualization</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>8-Puzzle AI Visualization</h1>
+    <div id="controls">
+        <button id="scramble">Scramble</button>
+        <button id="solve">Solve</button>
+        <label><input type="checkbox" id="relaxed" /> Relaxed moves</label>
+        <label for="algorithm">Algorithm:</label>
+        <select id="algorithm">
+            <option value="astar" selected>A*</option>
+            <option value="bfs">BFS</option>
+            <option value="dfs">DFS</option>
+            <option value="ucs">UCS</option>
+            <option value="greedy">Greedy</option>
+        </select>
+    </div>
+    <div id="current-algo">Algorithm: <span id="algo-val">A*</span></div>
+    <div id="start-heuristic">Start Heuristic: <span id="start-heuristic-val">-</span></div>
+    <div id="heuristic">Current Heuristic: <span id="heuristic-val">-</span></div>
+    <div id="misplaced">Misplaced tiles: <span id="misplaced-val">-</span></div>
+    <div id="moves">Total Moves: <span id="moves-val">0</span></div>
+    <div id="board"></div>
+    <p><a href="interactive.html">Solve it yourself</a></p>
+    <footer>
+        <hr />
+        <p>8-Puzzle AI Visualization &amp; Interactive Solver &copy; 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
