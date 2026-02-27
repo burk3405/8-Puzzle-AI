@@ -6,11 +6,7 @@ A check box enables a "relaxed" version where tiles can move freely into the bla
 
 ## Usage
 
-1. Open `src/index.html` in your browser (or run a simple HTTP server):
-   ```sh
-   cd "c:\Users\acbur\OneDrive\Desktop\8 Puzzle\src"
-   python -m http.server
-   ```
+1. Open in your browser
 2. Click **Scramble** to randomize the board.
 3. Use the **Algorithm** dropdown to pick between A*, BFS, DFS, UCS or Greedy search.
 4. Press **Solve** to watch the selected algorithm run using the Manhattan heuristic (when applicable).
@@ -20,4 +16,5 @@ A check box enables a "relaxed" version where tiles can move freely into the bla
 
 A footer on each page credits the visualization project and links back and forth.
 Heuristic value and misplaced tile count are displayed above the board. The board updates in real time as
+
 tiles are moved manually or by the solver.
